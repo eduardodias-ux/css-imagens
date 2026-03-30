@@ -1,0 +1,21 @@
+.mural {
+  width: 900px;
+  background-color: #ddd;
+  margin: 0 auto; /* Centraliza o mural na tela */
+}
+
+.foto {
+  display: inline-block;
+  width: 250px;        /* Largura inicial */
+  padding: 20px;       /* Preenchimento interno */
+  border: 5px solid;   /* Moldura externa */
+  background: white;
+  margin: 0 auto;
+}
+
+.foto img { width: 100%; 
+height: 200px;}
+
+* {
+    box-sizing: border-box;
+}
